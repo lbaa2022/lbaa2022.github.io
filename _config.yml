@@ -4,7 +4,8 @@ url: "https://lbaa2022.github.io"
 
 # THEME-SPECIFIC CONFIGURATION
 title: LBA Agents                                # site's title
-description: "스스로 불확실성을 자각하며 질문하면서 성장하는 에이전트(LBA, Learning-By-Asking) 기술 개발 과제의 연구 내용과 성과를 공유하는 홈페이지"      # used by search engines
+description: "불확실성을 자각하고 질문하며 성장하는 에이전트(LBA) 기술 개발 과제의 연구 내용과 성과를 공유하는 홈페이지"
+tagline: "질문하며 성장하는 에이전트 기술 개발"          # shown after the site title in the browser tab and search results      # used by search engines
 avatar: assets/img/lbaa-logo.jpg                         # Empty for no avatar in navbar
 favicon: favicon.ico                                    # Icon displayed in the tab
 
