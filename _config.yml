@@ -66,3 +66,7 @@ defaults:
       path: "googleec1bc8b8871ddef9.html"
     values:
       sitemap: false
+  - scope:
+      path: "naverad7e19f575f6e8a5b3538f00bda143f6.html"
+    values:
+      sitemap: false
